@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPTV King - Premium IPTV Streaming</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #ff00ff, #00ffff);
+            padding: 20px;
+            text-align: center;
+            animation: gradient 5s ease infinite;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .logo {
+            font-size: 3em;
+            font-weight: bold;
+            color: #ffd700;
+            text-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff; }
+            to { text-shadow: 0 0 20px #ff00ff, 0 0 30px #00ffff; }
+        }
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: url('https://via.placeholder.com/1920x600?text=IPTV+King+Hero') no-repeat center/cover;
+            animation: fadeIn 2s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            animation: bounce 1s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        .cta-button {
+            background-color: #ffd700;
+            color: #121212;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .cta-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px #ffd700;
+        }
+        .pricing {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 50px 20px;
+        }
+        .price-card {
+            background: linear-gradient(135deg, #ff00ff, #00ffff);
+            border-radius: 10px;
+            padding: 30px;
+            margin: 20px;
+            width: 250px;
+            text-align: center;
+            animation: cardGlow 2s ease-in-out infinite alternate;
+            transition: transform 0.3s;
+        }
+        .price-card:hover {
+            transform: translateY(-10px);
+        }
+        @keyframes cardGlow {
+            from { box-shadow: 0 0 10px #ff00ff; }
+            to { box-shadow: 0 0 20px #00ffff; }
+        }
+        .price-card h2 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+        .price-card p {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .price-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .price-card li {
+            margin: 10px 0;
+        }
+        .buy-button {
+            background-color: #ffd700;
+            color: #121212;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .buy-button:hover {
+            background-color: #ff00ff;
+            color: #ffffff;
+        }
+        footer {
+            background-color: #000000;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">IPTV King</div>
+    </header>
+    <section class="hero">
+        <h1>Welcome to IPTV King!</h1>
+        <p>Your ultimate destination for premium IPTV streaming. Enjoy thousands of channels in HD quality!</p>
+        <button class="cta-button">Get Started Now</button>
+    </section>
+    <section class="pricing">
+        <div class="price-card">
+            <h2>3 Months</h2>
+            <p>£10</p>
+            <ul>
+                <li>Access to 10,000+ Channels</li>
+                <li>HD & 4K Quality</li>
+                <li>24/7 Support</li>
+            </ul>
+            <button class="buy-button">Buy Now</button>
+        </div>
+        <div class="price-card">
+            <h2>6 Months</h2>
+            <p>£22</p>
+            <ul>
+                <li>Access to 10,000+ Channels</li>
+                <li>HD & 4K Quality</li>
+                <li>24/7 Support</li>
+            </ul>
+            <button class="buy-button">Buy Now</button>
+        </div>
+        <div class="price-card">
+            <h2>12 Months</h2>
+            <p>£40</p>
+            <ul>
+                <li>Access to 10,000+ Channels</li>
+                <li>HD & 4K Quality</li>
+                <li>24/7 Support</li>
+            </ul>
+            <button class="buy-button">Buy Now</button>
+        </div>
+    </section>
+    <footer>
+        &copy; 2026 IPTV King. All rights reserved.
+    </footer>
+</body>
+</html>
